@@ -1,0 +1,13 @@
+.env*
+*.pem
+*.key
+*.log
+*.csv
+*.zip
+__pycache__/
+.venv/
+.agents/skills/supermind-quant-developer/
+data/*
+reports/*
+backtests/*
+!**/.gitkeep
